@@ -24,6 +24,9 @@ body {
     background-blend-mode: cover;
      background-blend-mode: darken;
 }
+.hero button {
+    margin-top: 2rem;
+}
 
 .content-home-title {
     justify-self: center;
@@ -116,6 +119,10 @@ body {
     border-radius: 50%;
     margin: 5px;
     border: 2px solid black;
+}
+
+.quotes {
+    margin-top: 5rem;
 }
 
 .quote-box {
